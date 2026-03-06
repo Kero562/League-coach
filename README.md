@@ -228,7 +228,7 @@ Tests cover:
 - Build scoring (player-fit selection, Laplace smoothing, fallback tiers)
 - Match analyzer (role filtering, item core extraction, core aggregation)
 
-## Production Guidance
+## Production Guidance A7A
 
 > **⚠️ Do not use `.env` files in production.** Use your platform's secret management:
 >
